@@ -1,0 +1,1 @@
+Welcome to the Healed In Spirit mobile app.
